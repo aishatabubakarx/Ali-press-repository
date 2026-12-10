@@ -51,11 +51,11 @@
         "stainless steel kitchen rack"
       ],
       "filters": {
-        "min_good_rate": 88,
-        "min_orders": 50,
-        "min_commission": 4,
-        "min_price": 80,
-        "max_price": 300
+        "min_good_rate": 85,
+        "min_orders": 20,
+        "min_commission": 3,
+        "min_price": 12,
+        "max_price": 150
       },
       "exclude_words": [],
       "description_templates": [
@@ -133,11 +133,11 @@
         "sideboard buffet cabinet"
       ],
       "premium_filters": {
-        "min_good_rate": 90,
-        "min_orders": 10,
-        "min_commission": 4,
-        "min_price": 300.01,
-        "max_price": 800
+        "min_good_rate": 88,
+        "min_orders": 5,
+        "min_commission": 3,
+        "min_price": 150.01,
+        "max_price": 400
       },
       "bulk_keywords": [
         "kitchen organization",
